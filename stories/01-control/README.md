@@ -1,5 +1,7 @@
 [← MathDiscovery](../../) · [001](https://github.com/spikeyang1030-maker/Coron-Conjecture) · [002](https://github.com/spikeyang1030-maker/Loop-Connectivity) · [中文](#中文)
 
+![The path from a question in Lviv to a counterexample and a loop criterion.](home.svg)
+
 # The price of doing nothing
 
 Imagine a steering rule that sends every nearby starting point home in one minute. Even if you are already home, it sends you out on a tiny round trip. Can we redesign the whole family so that you stay put at home, with no abrupt changes for anyone starting nearby?
