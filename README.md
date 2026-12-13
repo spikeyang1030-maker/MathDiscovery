@@ -8,10 +8,10 @@ The first two projects start from the same question in nonlinear control. If eve
 
 | ID | Project | Question | Status |
 | --- | --- | --- | --- |
-| 001 | Coron's conjecture | For analytic systems, does small-time local controllability guarantee such a choice with zero control at equilibrium? | Manuscript in preparation. Independent review pending. |
-| 002 | Loop connectivity | Can we characterize continuous steering by studying the connected component of zero in the space of return controls? | Lean 4 proof checked locally. Independent reproduction pending. |
+| 001 | [Coron's conjecture](https://github.com/spikeyang1030-maker/Coron-Conjecture) · [Statement](https://github.com/spikeyang1030-maker/Coron-Conjecture/blob/main/RECORD.md) | For analytic systems, does small-time local controllability guarantee such a choice with zero control at equilibrium? | Manuscript in preparation. Independent review pending. |
+| 002 | [Loop connectivity](https://github.com/spikeyang1030-maker/Loop-Connectivity) · [Proof map](https://github.com/spikeyang1030-maker/Loop-Connectivity/blob/main/Loops/README.md) | Can we characterize continuous steering by studying the connected component of zero in the space of return controls? | Lean 4 proof checked locally. Independent reproduction pending. |
 
-Each project will have a separate repository for its manuscripts, verification materials, and release history. Links will appear here as the projects go public. The Lean check covers the formal statement in project 002 only. Independent mathematical review of both projects remains open.
+Each project has its own repository. The statement and proof map describe the claims and the scope of the checks. The Lean check covers the formal statement in project 002 only. Independent mathematical review of both projects remains open.
 
 ---
 
@@ -23,7 +23,7 @@ Each project will have a separate repository for its manuscripts, verification m
 
 | 编号 | 课题 | 进展 |
 | --- | --- | --- |
-| 001 | Coron 猜想与解析系统的连续归零 | 论文整理中，待独立数学审查 |
-| 002 | 回路连通性与连续控制选择 | 形式化证明已通过本地 Lean 4 核验，待独立复现及数学审查 |
+| 001 | [Coron 猜想与解析系统的连续归零](https://github.com/spikeyang1030-maker/Coron-Conjecture) · [命题](https://github.com/spikeyang1030-maker/Coron-Conjecture/blob/main/RECORD.md) | 论文整理中，待独立数学审查 |
+| 002 | [回路连通性与连续控制选择](https://github.com/spikeyang1030-maker/Loop-Connectivity) · [证明导读](https://github.com/spikeyang1030-maker/Loop-Connectivity/blob/main/Loops/README.md) | 形式化证明已通过本地 Lean 4 核验，待独立复现及数学审查 |
 
-各课题将在独立仓库发布手稿、核验材料和版本记录。这里会逐项补上链接。Lean 核验目前只覆盖第 002 项的形式化命题。
+点击课题名称进入独立仓库，也可以直接阅读命题与证明导读。Lean 核验目前只覆盖第 002 项的形式化命题。
