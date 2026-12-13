@@ -8,10 +8,10 @@ The first two projects start from the same question in nonlinear control. If eve
 
 | ID | Project | Question | Status |
 | --- | --- | --- | --- |
-| 001 | [Coron's conjecture](https://github.com/spikeyang1030-maker/Coron-Conjecture) · [Statement](https://github.com/spikeyang1030-maker/Coron-Conjecture/blob/main/RECORD.md) | For analytic systems, does small-time local controllability guarantee such a choice with zero control at equilibrium? | Manuscript in preparation. Independent review pending. |
-| 002 | [Loop connectivity](https://github.com/spikeyang1030-maker/Loop-Connectivity) · [Proof map](https://github.com/spikeyang1030-maker/Loop-Connectivity/blob/main/Loops/README.md) | Can we characterize continuous steering by studying the connected component of zero in the space of return controls? | Lean 4 proof checked locally. Independent reproduction pending. |
+| 001 | [Coron's conjecture](https://github.com/spikeyang1030-maker/Coron-Conjecture) · [Statement](https://github.com/spikeyang1030-maker/Coron-Conjecture/blob/main/RECORD.md) | For analytic systems, does small-time local controllability guarantee such a choice with zero control at equilibrium? | [Manuscript v1 (PDF)](https://github.com/spikeyang1030-maker/Coron-Conjecture/blob/fec531cce8101a7d0828330db07d4843504f8841/main.pdf) · Independent review pending. |
+| 002 | [Loop connectivity](https://github.com/spikeyang1030-maker/Loop-Connectivity) · [Proof map](https://github.com/spikeyang1030-maker/Loop-Connectivity/blob/main/Loops/README.md) | Can we characterize continuous steering by studying the connected component of zero in the space of return controls? | [Guide (PDF)](https://github.com/spikeyang1030-maker/Loop-Connectivity/blob/241792f27093517b4b243d8fa56ee8aad27d08ab/guide.pdf) · [Lean theorem](https://github.com/spikeyang1030-maker/Loop-Connectivity/blob/241792f27093517b4b243d8fa56ee8aad27d08ab/Loops/Theorem.lean) · [Local check](https://github.com/spikeyang1030-maker/Loop-Connectivity/blob/241792f27093517b4b243d8fa56ee8aad27d08ab/verification.txt) passed. Independent reproduction pending. |
 
-Each project has its own repository. The statement and proof map describe the claims and the scope of the checks. The Lean check covers the formal statement in project 002 only. Independent mathematical review of both projects remains open.
+Each project has its own repository. The PDF, theorem and verification links point to the first public versions. The Lean check covers the formal statement in project 002 only. Independent mathematical review of both projects remains open.
 
 ---
 
@@ -23,7 +23,7 @@ Each project has its own repository. The statement and proof map describe the cl
 
 | 编号 | 课题 | 进展 |
 | --- | --- | --- |
-| 001 | [Coron 猜想与解析系统的连续归零](https://github.com/spikeyang1030-maker/Coron-Conjecture) · [命题](https://github.com/spikeyang1030-maker/Coron-Conjecture/blob/main/RECORD.md) | 论文整理中，待独立数学审查 |
-| 002 | [回路连通性与连续控制选择](https://github.com/spikeyang1030-maker/Loop-Connectivity) · [证明导读](https://github.com/spikeyang1030-maker/Loop-Connectivity/blob/main/Loops/README.md) | 形式化证明已通过本地 Lean 4 核验，待独立复现及数学审查 |
+| 001 | [Coron 猜想与解析系统的连续归零](https://github.com/spikeyang1030-maker/Coron-Conjecture) · [命题](https://github.com/spikeyang1030-maker/Coron-Conjecture/blob/main/RECORD.md) | [论文 v1（PDF）](https://github.com/spikeyang1030-maker/Coron-Conjecture/blob/fec531cce8101a7d0828330db07d4843504f8841/main.pdf) 已公开，待独立数学审查 |
+| 002 | [回路连通性与连续控制选择](https://github.com/spikeyang1030-maker/Loop-Connectivity) · [证明导读](https://github.com/spikeyang1030-maker/Loop-Connectivity/blob/main/Loops/README.md) | [导读（PDF）](https://github.com/spikeyang1030-maker/Loop-Connectivity/blob/241792f27093517b4b243d8fa56ee8aad27d08ab/guide.pdf) · [Lean 定理](https://github.com/spikeyang1030-maker/Loop-Connectivity/blob/241792f27093517b4b243d8fa56ee8aad27d08ab/Loops/Theorem.lean) · [本地核验记录](https://github.com/spikeyang1030-maker/Loop-Connectivity/blob/241792f27093517b4b243d8fa56ee8aad27d08ab/verification.txt)。已通过本地核验，待独立复现及数学审查 |
 
-点击课题名称进入独立仓库，也可以直接阅读命题与证明导读。Lean 核验目前只覆盖第 002 项的形式化命题。
+点击课题名称进入独立仓库，文稿、定理源码和核验记录的链接指向首个公开版本。Lean 核验目前只覆盖第 002 项的形式化命题。
